@@ -1,0 +1,7 @@
+target/
+out/
+dados/
+*.class
+.idea/
+*.iml
+.vscode/
